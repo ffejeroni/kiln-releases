@@ -22,7 +22,7 @@ big controls instead of a wall of numbers, and each comes in its own colour.
 | **Kiln Firing** | Mix analyzer and guide | A second set of ears that doesn't get tired. (Formerly Spyhole.) |
 | **Kiln Coil** | Snare | Wound tight. One Fat dial for a thick, loud snare. |
 | **Kiln Slake** | Track prep | First on every track. Brings a quiet recording up to a healthy level and clears out the hum, rumble and hiss that came with it. |
-| **Kiln Damper** | Vocal gate | Drums out, singer in. A gate that rides like a fader and learns how your drums bleed into the vocal mic. |
+| **Kiln Damper** | Smart gate | Drums out, singer in. Learns what's bleeding into the mic and softens it instead of a hard cut, riding like a fader. |
 
 ## Install
 
