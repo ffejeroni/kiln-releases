@@ -18,11 +18,12 @@ Kiln you agree to it. It's written to be read, so here it is in plain English.
   account). After that, an unlicensed plugin still opens and keeps your settings, but passes
   audio through unchanged until you buy it.
 
-A licence covers the plugin you bought it for, or every Kiln plugin if you bought Everything,
-including updates to those plugins while we keep making them.
+A licence covers the plugin you bought it for, or every Kiln plugin if you bought All Plugins,
+including updates to those plugins while we keep making them. A bundle (All Plugins, and later All
+Pedals, All Amps, All Synths or Everything, which is all of them) covers what it names.
 
 **Gifts.** Kaolin, Flux, Feldspar and Frit can't be bought: they come with joining the mailing
-list, referring a friend, or an Everything purchase, as described on the website. A gift lasts
+list, referring a friend, or an All Plugins purchase, as described on the website. A gift lasts
 as long as what earned it does (Kaolin goes back to passing audio through if you leave the
 mailing list within 30 days; a gift earned with a purchase goes if that purchase is refunded).
 
