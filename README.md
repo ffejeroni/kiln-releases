@@ -85,7 +85,7 @@ SmartScreen warning: More info → Run anyway) and not yet tested in every DAW.
 
 ## Requirements
 
-Apple Silicon Mac, macOS 12 or later (the menu-bar app needs macOS 13). AU for Logic Pro;
+Apple Silicon Mac, macOS 12 or later (the menu-bar app too). AU for Logic Pro;
 VST3 for other hosts.
 
 ## Tips
