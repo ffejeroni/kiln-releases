@@ -1,8 +1,8 @@
 # Kiln End-User Licence Agreement
 
-*Version 1.0. Effective [DATE].*
+*Version 1.0. Effective November 27, 2026.*
 
-This is the agreement between you and [OWNER] ("we") for the Kiln audio plugins, the Kiln
+This is the agreement between you and Kiln Audio ("we") for the Kiln audio plugins, the Kiln
 menu-bar app, and anything else in a Kiln download (together, "Kiln"). By installing or using
 Kiln you agree to it. It's written to be read, so here it is in plain English.
 
@@ -23,9 +23,9 @@ including updates to those plugins while we keep making them. A bundle (All Plug
 Pedals, All Amps, All Synths or Everything, which is all of them) covers what it names.
 
 **Gifts.** Kaolin, Flux, Feldspar and Frit can't be bought: they come with joining the mailing
-list, referring a friend, or an All Plugins purchase, as described on the website. A gift lasts
-as long as what earned it does (Kaolin goes back to passing audio through if you leave the
-mailing list within 30 days; a gift earned with a purchase goes if that purchase is refunded).
+list or with any purchase, as described on the website. They stay yours if you leave the mailing
+list; if your only purchase is refunded and you aren't on the list, they go back to passing audio
+through.
 
 ## 2. What you can't do
 
@@ -40,7 +40,7 @@ act on.
 
 ## 3. Ownership
 
-Kiln and its code, designs, names and artwork belong to [OWNER]. This agreement gives you a
+Kiln and its code, designs, names and artwork belong to Kiln Audio. This agreement gives you a
 licence to use Kiln; it doesn't sell you the software itself. Kiln includes some third-party
 parts under their own licences, listed in section 9.
 
@@ -64,8 +64,9 @@ paid for it. Some places don't allow these limits, in which case they apply as f
 
 ## 7. Refunds
 
-[Refund policy, e.g. "If Kiln doesn't work for you, email us within 30 days of purchase for a
-full refund."]
+If Kiln doesn't work for you, ask within 14 days of buying it for a full refund, as described in
+the refund policy on the website (kilnplugin.com/refunds.html). Purchases are made through Paddle.com,
+our reseller and the merchant of record.
 
 ## 8. Ending this agreement
 
@@ -83,7 +84,7 @@ stop using Kiln and delete it. Sections 3, 5, 6 and 10 continue after it ends.
 
 ## 10. General
 
-This agreement is governed by the laws of [STATE / COUNTRY]. If any part of it can't be
+This agreement is governed by the laws of the State of Michigan, United States. If any part of it can't be
 enforced, the rest still applies. It's the whole agreement between us about Kiln.
 
-Questions: [CONTACT EMAIL].
+Questions: support@kilnplugin.com.
