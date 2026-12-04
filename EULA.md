@@ -2,7 +2,7 @@
 
 *Version 1.0. Effective November 27, 2026.*
 
-This is the agreement between you and Kiln Audio ("we") for the Kiln audio plugins, the Kiln
+This is the agreement between you and Kiln Audio, operated by Jeffrey Belcher as a sole proprietor ("we"), for the Kiln audio plugins, the Kiln
 menu-bar app, and anything else in a Kiln download (together, "Kiln"). By installing or using
 Kiln you agree to it. It's written to be read, so here it is in plain English.
 
